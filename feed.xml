@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>靖玮晨间早报</title>
+    <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
+    <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
+    <language>zh-cn</language>
+    <lastBuildDate>Wed, 02 Dec 2026 11:12:29 +0800</lastBuildDate>
+    <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Bill</itunes:author>
+    <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://jixudong0311-glitch.github.io/morning-brief-podcast/cover.jpg" />
+    <image>
+      <url>https://jixudong0311-glitch.github.io/morning-brief-podcast/cover.jpg</url>
+      <title>靖玮晨间早报</title>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
+    </image>
+    <item>
+      <title>晨间早报 2026年12月2日</title>
+      <description>今日节目（2026年12月2日，星期三）
+
+时间轴
+00:00 开场
+00:17 每日法商早报（12月2日）
+04:07 每日AI法务资讯（12月2日）
+06:48 12月1日晚间法规监测更新
+08:24 收尾
+
+本期要点
+• 市场监管总局解读：373项国家标准自12月1日起实施，属推荐性标准，不宜写成“评测新规”；同批“企业智能制造效能评测方法”并非消费品对比测评。
+• 补报27种产品国家监督抽查：1314批次中81批次不合格，学生文具、老人鞋问题相对集中，儿童手表还发现无3C认证证书的情况。
+• 最高人民法院发布第六批老年人权益保护典型案例（5件），具有示范意义，但不能代替个案判断。
+• 科蓝软件收到北京证监局行政处罚事先告知书，拟罚款合计870万元；股票自今日起实施其他风险警示（ST科蓝）。此为拟处罚，并非最终决定。
+• 商务部对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚，自12月1日起继续征收反倾销税五年。
+• 商务部、海关总署2026年第63号公告：对部分腿式机器人及相关关节、软件和技术实施出口管制，12月29日起施行。
+• 12月1日实施的两项标准：公安部强制性公共安全行业标准将生成式人工智能服务纳入互联网交互式服务安全管理系列；工信部批准智能体推荐性通信行业标准。
+• 国外动态：新墨西哥州起诉xAI；校园Gemini相关诉讼与议员调查呼吁；纽约联邦法院责令Udio在12月18前提交提示词和输出日志样本。
+• 截止日期提醒：户外广告合规指引、检验检测沙盒细则征求意见12月5日截止；国家数据局人工智能用数规则征求意见12月6日截止。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应早报与简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-02.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-02.mp3" length="8227926" type="audio/mpeg" />
+      <itunes:duration>08:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
+  </channel>
+</rss>
