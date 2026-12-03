@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 11:12:29 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:46:02 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,37 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月3日</title>
+      <description>今日节目（2026年12月3日，星期四）
+
+时间轴
+00:00 开场
+00:17 每日法商早报（12月3日）
+06:02 每日AI法务资讯（12月3日）
+09:39 12月2日晚间法规监测更新
+12:08 收尾
+
+本期要点
+• 福建消委会指出：AI数字人不得冒充“资深测评人”、虚构“亲测”“复购”体验，并须显著持续标识AI生成。这是对既有法律的适用提示，《中国消费者报》12月3日刊载，不是新法或新的处罚决定。
+• 补报山西反不正当竞争典型案例（10起）：报道写明一起直播刷单金额达1.7亿元；还有商业贿赂、虚假功效及用AI抓取留言贬损同行等情形。官方原页本期早报未打开，金额和定性以官方原文为准。
+• 市场监管总局“十五五”反垄断发布会提出将制定《垄断协议个人责任适用指引》，文本尚未公布；同日就拟废止41项国家计量技术规范征求意见，截止2027年1月3日。后者不是检测资质或评测新规。
+• 最高人民法院发布9件破产典型案例。案例九依浦东新区地方性法规判高管赔偿100万元，不能写成全国新法已经生效；企业破产法修订草案不等于已施行。
+• 补报商务部公告2026年第66号：就欧盟碳边境调节机制及其拟扩围公开征求意见，12月31日截止。这不是已经决定的救济或反制措施。
+• 工信部公示9项人形机器人强制性国家标准立项，公示期12月3日至9日。这是立项计划征求意见，标准尚未发布实施。
+• 欧盟人工智能法案两项禁止性规定已于12月2日开始适用，委员会同时向主要应用商店和平台发出数字服务法问询；违反最高可处3500万欧元或全球年营业额的7%。指南征求意见截止2027年1月8日22:00（欧洲中部时间）。
+• 美国第三巡回上诉法院拒绝再审Westlaw训练数据案，维持“不构成合理使用”的意见；这不是新的实体判决。美国众议院就AI代理网络攻击举行听证，不是新立法。
+• 截止日期提醒：户外广告合规指引、检验检测沙盒细则征求意见12月5日截止，还剩2天；国家数据局人工智能用数规则征求意见12月6日截止；人形机器人强制国标立项意见12月9日截止；腿式机器人出口管制仍于12月29日实施。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应早报与简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-03.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-03.mp3" length="11807895" type="audio/mpeg" />
+      <itunes:duration>12:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月2日</title>
       <description>今日节目（2026年12月2日，星期三）
