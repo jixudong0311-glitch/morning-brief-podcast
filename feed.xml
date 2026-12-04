@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:59:29 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:42:12 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,37 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月4日</title>
+      <description>今日节目（2026年12月4日，星期五）
+
+时间轴
+00:00 开场
+00:17 每日法商早报（12月4日）
+08:24 每日AI法务资讯（12月4日）
+14:51 12月3日晚间法规监测更新
+18:41 收尾
+
+本期要点
+• 牙膏强制性安全国家标准《牙膏 安全通用技术要求》（GB 48760—2026）已发布，实施日期为2028年6月1日。这是已发布、尚未实施的强制标准；本期未打开标准全文和批准发布公告期号，不能把新闻稿当作已经施行的处罚依据。
+• 补核江西网络直播营销合规指引：据《中国消费者报》等报道及省局官网介绍稿，将于12月25日施行，覆盖五类主体。这是地方合规指引，不是全国新法；正式全文和文号仍未取得。
+• 五部门发布第一批安全生产行刑衔接典型案例（3件）。这是典型案例，不是新的司法解释。官方强调事前追责：关闭或篡改监控、无证储存危化品可能构成危险作业罪；特种作业考试组织作弊可能构成犯罪。
+• 补报天津直播电商典型案例：报道写明商标侵权服装货值1034.86万元并移送公安；直播口播宣称“只有咱们做到了抗菌的菜刀”被罚10万元。官方原页和决定书未打开，金额和定性以报道为准。
+• 美国司法部12月3日发布超级智能企业合规评估指引，强调限定智能体权限、实时监测影响并接受独立测试。这是检控评估指引，不是新制定法；备忘录全文本期未稳定打开。
+• 日本数字厅工作组草案提出，对在日本广泛提供的高性能AI服务拟规定防重大恶影响义务、事故报告、命令及罚则。仍是草案，不是已通过的修法。
+• 补报两起诉讼（均非判决）：荷兰Icecat起诉OpenAI，指控产品数据库被抓取用于训练；英国PRS加入丹麦Koda对Suno的版权诉讼。
+• 京津冀三地消协发布除醛果冻及除醛仪产品宣称规范及平台审核指引。这是消协行业规范指引，不是政府规章；单独成文全文未打开。比较试验本身未被禁止。
+• 截止日期提醒：户外广告合规指引、检验检测沙盒细则征求意见12月5日截止，只剩1天；国家数据局人工智能用数规则征求意见12月6日截止，还剩2天；人形机器人强制国标立项意见12月9日截止；江西直播合规指引据报道12月25日施行；腿式机器人出口管制仍于12月29日实施；商务部碳边境调节机制征求意见及制造业中试验证需求集中填报12月31日截止。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应早报与简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-04.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-04.mp3" length="18096107" type="audio/mpeg" />
+      <itunes:duration>18:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月3日</title>
       <description>今日节目（2026年12月3日，星期四）
