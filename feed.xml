@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:07:52 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:38:39 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,35 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月5日</title>
+      <description>今日节目（2026年12月5日，星期六）
+
+时间轴
+00:00 开场
+00:18 12月4日晚间法规监测更新
+08:11 收尾
+
+说明：今日每日法商早报、每日AI法务资讯截至制作时尚未出新稿，本期仅收录12月4日晚间法规监测更新（检索窗口为12月3日18:10至12月4日18:25）。
+
+本期要点
+• 最紧急：户外广告合规指引、检验检测沙盒细则征求意见今天（12月5日）截止。官方公告页昨晚已复核，截止日期未变。不开展户外广告、也不是或无意申请成为检验检测机构的，通常不必专门提交意见；如评测业务需委托或引用检测机构数据，建议在截止前评估沙盒机制对出证范围和合作安排的影响。
+• 补报广州市市场监管局11月30日《关于规范餐饮直播经营行为及“探店”视频的提醒告诫书》，官方原文已核验。这是地方行政提醒，不是新的地方性法规或政府规章。其中明确：以知识介绍、体验分享、消费测评等形式推销并附加购物链接等购买方式的，须显著标明“广告”。该要求是对《广告法》和《互联网广告管理办法》既有规则的适用提示，不是广州新创设的义务；原文没有把未附购买方式的独立测评一律定为广告。
+• 跟进江西网络直播营销合规指引：市场监管总局网站12月4日转载介绍稿，称自12月25日起施行。这是介绍稿后续转载，正式全文和文号仍未打开，不能把新闻转述写成已核验法条。
+• 天津直播电商典型案例昨天早报已详述，本期不重复；市市场监管委官网昨晚仍返回403，官方原页尚未核验。
+• 市场监管总局、财政部令第131号《涉企收费违法行为处理办法》于总局信息公开页12月4日公开，自2027年1月1日施行。这是部门规章，规范向企业乱收费，并不直接规范直播、广告或评测内容。可能相关的仅是不得没有法律法规依据、强制或变相强制企业参加评比、检测、认定、认证等活动并收费。
+• 网信方面本窗口未见新的部门规章、规范性文件或新的在范围征求意见稿。
+• 截止日期提醒：国家数据局人工智能用数规则征求意见12月6日截止，还剩1天；人形机器人强制国标立项意见12月9日截止；第二批网络安全标识产品目录及三项实践指南12月20日截止；江西直播合规指引据报道12月25日施行，企业守信激励工作通知征求意见同日截止；腿式机器人出口管制仍于12月29日实施；商务部碳边境调节机制征求意见及制造业中试验证需求集中填报12月31日截止。上海市品质电商直播间运营管理规范施行日仍为2027年1月1日，标准全文尚未打开；重庆市消费者权益保护条例（2026年修订）施行日仍为2027年3月15日。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应法规监测简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-05.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-05.mp3" length="8027471" type="audio/mpeg" />
+      <itunes:duration>08:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月4日</title>
       <description>今日节目（2026年12月4日，星期五）
