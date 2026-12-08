@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:40:23 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:39:01 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,35 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月8日</title>
+      <description>今日节目（2026年12月8日，星期二）
+
+时间轴
+00:00 开场
+00:20 每日法商早报（12月8日，第十五期，8条）
+06:02 每日AI法务资讯（12月8日，8条）
+10:40 12月7日晚间法规监测更新
+12:29 收尾
+
+本期要点
+• 补报：抖音生活服务12月4日更新AIGC创作规范，严禁AI虚拟人代替真人到店体验并发表主观评价、严禁AI虚构排队抢购场面。这是平台规则，不是国家法律。
+• 《上海市优化营商网络环境若干规定》（市政府令第27号）将“影响公众公正评判的误导性信息”等六类涉企侵权信息纳入平台投诉受理，2027年1月1日施行，效力限于上海市。针对编造虚假、误导性信息，未把基于事实的客观测评列为侵权。
+• 南京江北新区法院认定线上线下同款冲锋衣价差不构成价格欺诈，驳回“退一赔三”。媒体刊载的个案，裁判文书未取得。
+• 杭州全国电商质标委12月7日发布两项标准化研究成果，含“电子商务平台检测报告真实性评价与溯源”，非标准文本，将择优转化为国家标准草案。
+• 国外：加州提出前沿AI“限速”法案（提案，未通过）；日本要求明确AI智能体在民法下的定位（政府中期整理）；Tumbler Ridge案OpenAI驳回起诉动议未删节公开，主张无报警义务（被告动议，非裁判）；Bloomsbury收到Anthropic版权和解首笔720万英镑；韩国消费者院限制AI助手代查投诉（机构内部指引）。
+• 法规监测：12月7日晚间未检索到新的法律、规章或征求意见稿。微信自媒体账号信息核验12月10日起执行，还剩2天。
+• 截止日期提醒：人形机器人强制国标立项意见12月9日截止；微信自媒体账号新规12月10日执行；网络安全标识目录征求意见12月20日截止；企业守信激励通知征求意见12月25日截止；江西直播营销合规指引据介绍稿12月25日施行。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应早报与简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-08.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-08.mp3" length="12553117" type="audio/mpeg" />
+      <itunes:duration>13:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月7日</title>
       <description>今日节目（2026年12月7日，星期一）
