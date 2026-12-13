@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:33:50 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 08:38:16 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,33 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月13日</title>
+      <description>今日节目（2026年12月13日，星期日）
+
+时间轴
+00:00 开场
+00:19 12月12日晚间法规监测更新
+11:29 收尾
+
+说明：今日每日法商早报、每日AI法务资讯截至制作时尚未出新稿，本期仅收录12月12日晚间法规监测更新（检索窗口为12月11日18:17至12月12日18:22）。
+
+本期要点
+• 补报：四川、重庆市场监管部门12月11日联合发布10起网络交易典型案件，此前各期未收录。涉及直播人员身份未核验且无备查记录（璧山，责令改正并罚款1000元）、以“农户”出镜演绎剧情但实际由食品公司生产（潼南，罚款5万元）、私域直播宣传南极磷虾油功效（自贡，罚款1万元）、直播间虚假价格比较（成都，警告并罚款10万元）等。均为既有规则下的执法案例，没有新义务。
+• 新增案例：山东省市场监管局公布食品安全专项整治典型案例（第九批），含功效宣称、引证数据未标出处等。邹平案再次体现《广告法》第十七条：引证内容应真实、准确，并表明出处。山东局官网未直接打开，依据转载的官方微信号全文核验。
+• 跟进：抖音电商《虚假交易》处置细则修订公示已核验原文，新增商家诱导好评治理规则，按违规程度警告、取消评价、限制功能或扣违约金；公示期至12月17日，预计12月18日生效。平台规则，不是法规。
+• 截止日期提醒：中消协2027年比较试验项目征集今天（12月13日）23:59截止；抖音虚假交易细则公示12月17日截止；网络安全标识目录征求意见12月20日截止；企业守信激励通知征求意见、江西直播营销合规指引介绍稿12月25日；江苏反不正当竞争条例草案2027年1月4日截止。
+• 本窗口没有新发布的法律、法规、规章或在范围征求意见稿。测评合规深读、立法预警均无重要新增；汽车碰撞测评博主案仍未见二审判决。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应法规监测简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-13.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-13.mp3" length="11331842" type="audio/mpeg" />
+      <itunes:duration>11:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月12日</title>
       <description>今日节目（2026年12月12日，星期六）
