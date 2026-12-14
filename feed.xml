@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 08:38:16 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:33:03 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,39 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月14日</title>
+      <description>今日节目（2026年12月14日，星期一）
+
+时间轴
+00:00 开场
+00:22 每日法商早报（12月14日，第十九期）
+08:19 每日AI法务资讯（12月14日）
+14:22 12月13日晚间法规监测更新
+18:31 收尾
+
+说明：三路早报今日均已出稿。法商早报、AI法务资讯周末未出刊，本期两路均覆盖周末内容；法规监测为12月13日晚间更新（检索窗口为12月12日18:22至12月13日约18:25）。
+
+本期要点
+• 郑州检测公司“无样直出”假报告案：央视12月13日报道，督察组暗访不到12小时即拿到印有CMA、CNAS标志的检测报告，法定代表人樊某某等3人被刑事拘留。执法与刑事侦查进展，不是新法规，拘留不等于定罪。《网络测评活动规范》第八条要求测评主体核验检测机构资质和报告真伪。建议本周抽查近期引用或合作机构出具的检测报告。
+• 平台规则两个12月17日节点：抖音电商虚假交易处置细则修订公示新增“商家诱导好评”治理（好评返现、包裹卡片等），预计12月18日生效（昨日已播，本期补充细节）；快手电商达人虚假宣传细则意见征集，拟将恶劣违规资金冻结由90天延至365天，合作达人3个以上批量或集中违规可视为商家知情。均为未生效的平台规则。
+• 网安标委《个人信息识别指南》（网安秘字〔2026〕139号）：算法画像、评分，以及与订单关联后的快递单号等，也可能构成个人信息。实践指南，非强制标准。
+• 冀中能源及关联方因涉嫌未按规定披露关联交易被证监会立案，涉及全资子公司与关联方的交易。立案不等于处罚。
+• 闲鱼AI商品治理公告：禁止境外大模型账号代充、API中转、Token转售、去AI标识工具、深度伪造工具等六类交易。平台规则。建议排查公司AI服务来源及对外发布的AI内容是否被去除标识。
+• AI内容版权与肖像：专家认为AI续写经典剧集沿用原剧表达可能落入改编权，导演评论区留言不构成授权；AI短剧“融脸”的侵权认定看可识别性。均为专家或律师观点。
+• 国外：以色列竞争监管机构申请临时禁令，阻止Meta在WhatsApp限制竞品AI智能体，法庭尚未裁定；加州前沿AI安全行政令；Skyhorse起诉SpaceXSI涉Grok训练数据（原告指控）。
+• 法规监测：本窗口没有新发布的法律、法规、规章或在范围征求意见稿。镇江“铁拳”案例含抖音直播展示样品与实际销售商品不一致案（官方原文未核验）；补报抖音直播间虚假热销贴片治理公告。
+• 截止日期提醒：快手意见征集、抖音公示12月17日截止；网络安全标识目录征求意见12月20日截止；企业守信激励征求意见、江西直播营销合规指引介绍稿12月25日；江苏反不正当竞争条例草案2027年1月4日截止。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应早报与简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-14.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-14.mp3" length="18088150" type="audio/mpeg" />
+      <itunes:duration>18:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月13日</title>
       <description>今日节目（2026年12月13日，星期日）
