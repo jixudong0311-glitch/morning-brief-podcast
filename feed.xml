@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:36:19 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:35:42 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,39 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月22日</title>
+      <description>今日节目（2026年12月22日，星期二）
+
+时间轴
+00:00 开场
+00:25 每日法商早报（12月22日，第二十四期）
+10:25 每日AI法务资讯（12月22日）
+18:00 12月21日晚间法规监测更新
+24:34 收尾
+
+说明：三路早报今日均已出稿，本期全部收录并去重联播。每日法商早报检索截止12月22日06:23；每日AI法务资讯更新于12月22日07:10；直播广告自媒体法规监测为12月21日晚间更新（18:13，补齐12月17日晚至21日晚四日增量）。
+
+本期要点
+• 三部门通报尊界V800踏板断裂结论并提出“进一步规范汽车行业网络测评活动”（12月19日回溯）：查明系支架结构强度设计问题，江淮同步召回25321辆；目前尚无具体测评新规条文（中国汽研相关质疑与懂车帝网传规则原文仍待核实）。建议高争议选题严守样品留存、测试可复现、原始数据链路完整及严格区分CMA与CNAS的底线。
+• 全国人大常委会拟12月28日—31日首审《人工智能法草案》：委员长会议建议议程首次纳入AI专门立法，同批拟审《价格法修正草案》等（草案全文尚未公开）。建议纳入GCπ跨年重点跟踪议题，待一审后紧盯征求意见稿。
+• 最高法发布涉外法律适用法司法解释（三）（法释〔2026〕21号，2027年1月1日施行）：明确网络消费者合同经营者不得以协议选法对抗商品/服务提供地法，网络侵害人格权适用被侵权人经常居所地法（涉港澳参照适用）。建议元旦前后复核跨境采购与涉港澳合同准据法条款。
+• 上海松江法院审结“AIGC动态创意”换脸拟声带货案（一审判赔3.65万元）：两被告未经授权开启平台AIGC动态创意批量裂变100余条带货视频，法院驳回“工具自动生成”抗辩认定故意侵权。建议内控端禁用未授权素材的AIGC裂变，维权端遇冒充带货24小时内同步平台投诉加公证保全。
+• 12月LPR连续19个月不变（3.0%/3.5%）与英伟达收购Hugging Face：欧盟受理审查英伟达约129.3亿美元收购Hugging Face（未达门槛仍纳管，批准前不得交割）；美国国会通过含MATCH Act等出口管制法案送交总统，欧盟声明“遗憾”；OpenAI推出Voyager定向准入计划与GPT-Ada（附更严预览条款）。
+• 国内AI监管增量：证监会明确AI“人在环路”双底线及“自主决策度×外溢性”二维风险台账；浙江省委网信办新增3款API登记服务，重申上线应用须显著公示模型名称及登记号；《人民法院报》综述明确生成式AI无独立主体资格、服务提供者担责边界。
+• 海外AI诉讼与治理增量：Meta因Muse智能体涉嫌通过系统推送通知越权读取Signal加密消息遭美联邦集体诉讼；xAI自愿撤回对科罗拉多州AI法诉讼；英国上诉法院驳回Getty Images诉Stability AI上诉（模型权重不构成英国法下侵权复制品，但输出侵权风险不豁免）；Wise Music同步起诉Suno与Anthropic索赔超10亿美元（追加DMCA规避与删除CMI指控）；Anthropic发布Claude 5.6及宪法v2明确禁止AI擅自对外“吹哨”，OpenAI推出GPT-6.2 Cyber。
+• 12月21日晚间法规监测重点：逐条拆解市监总局直播电商广告三份指南征求意见稿（截止2027年1月17日），明确“有一定影响的自然人”量化标准（50万粉/单场1万观看/1000件或10万元）、3年留档、同场口误免罚6项除外及谐音暗语从重，梳理5处建议提交修改意见的争议条款（尤其独立消费测评豁免边界）；福建《互联网广告发布合规指引》获总局官网推介（消费测评挂链须标明“广告”、AI与数字人须主动声明）；重庆、亳州两批直播逼单话术/虚构背书/绝对化用语典型案例。
+• 关键期限提醒：今天（12月22日）抖音《严重违规营销》处置细则公示截止；12月23日抖音创作者作弊细则及快手机顶盒公告意见征集截止；12月25日企业守信激励、12月26日国家数据局行动计划征求意见截止；12月28日—31日全国人大常委会第二十六次会议；2027年1月4日江苏反不正当竞争条例草案、1月17日市监总局直播电商广告三份指南、1月24日国标《电子商务平台广告发布管理规范》征求意见截止。
+
+以上判断是编辑观点，不构成法律意见或投资建议。完整条目和原文链接见对应早报与简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-22.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-22.mp3" length="23891097" type="audio/mpeg" />
+      <itunes:duration>24:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月21日</title>
       <description>今日节目（2026年12月21日，星期一）
