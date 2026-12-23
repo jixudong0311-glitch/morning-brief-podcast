@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:35:42 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:43:15 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,36 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月23日</title>
+      <description>今日节目（2026年12月23日，星期三）
+
+时间轴
+00:00 开场
+00:39 每日法商早报（12月23日，第二十五期）
+13:27 每日AI法务资讯（12月23日）
+20:54 12月22日晚间法规监测更新
+25:10 收尾
+
+说明：三路早报今日均已出稿，本期全部收录并去重联播。每日法商早报检索截止12月23日06:22；每日AI法务资讯更新于12月23日07:05；直播广告自媒体法规监测为12月22日晚间更新（18:15）。
+
+本期要点
+• 市监总局明确网售抽查不合格同步曝光直播间、主播及MCN机构：《网络销售重点工业产品质量安全监督管理规定》已于12月1日施行；北京试点京东/抖音/快手赋码核验已亮码1.3万余款，网售抽查品类增91%、批次增118%；食品用塑料/纸包装容器、电热食品加工设备3类生产许可细则即将公开征求意见。建议立即核对重点工业品选品赋码与进货查验留痕，并在供应商协议中明确抽检不合格自动下架与违约赔偿条款。
+• 中央网信办清理短视频虚假人设30.1万条、处置账号6.4万个：覆盖抖音、快手、小红书、视频号、B站，首案直指AI数字人“小海”卖惨带货；同日北京互联网法院生效判例支持平台永久封停伪造“助农”村干部人设卖发霉水果主播（冻结佣金90天、罚没2万违约金）。建议落实出镜人设资质核验清单，严禁AI数字人卖惨与无证冠名专家。
+• 四部门联合发布3起跨境电商走私典型案例：武汉佳某公司伙同刷单伪造“三单”将32亿余元一般贸易货物（化妆品、奶粉、红酒等）伪报保税进口，偷逃税4.8亿余元，平台被判罚金5亿元、12人获刑3年至13年。建议进口保健品/化妆品/食品选品强制核验一般贸易报关单与完税证明。
+• 市监总局第三批招投标整治案例严打虚假检测报告：擎云（湖北）检测未检先出7份虚假报告，被罚8.5万元并列严违、检测员另罚4万元；镇江华大检测伪造认证证书被罚3万元。建议审核品牌方报告建立双核验SOP（认证监管系统核验+原始检测记录与防伪码核验，严格区分CMA与CNAS）。
+• 月之暗面发布Kimi K3.2 Flash与海外反垄断升级：Kimi K3.2 Flash支持100万上下文+原生图片/视频输入，输出价直降88%至8元/百万token并适配国产芯片，建议法务审核采用“Flash初筛+旗舰复核”分层路由；印度CCI审查Meta WhatsApp推Muse屏蔽竞品AI；美国DOJ对DoorDash 170亿美元收购Instacart发出Second Request；发改委等八部门公开民企参与国家重大项目长效机制方案（发改投资〔2026〕1766号）。
+• 国内AI法务增量：上海知产法院二审审结AI角色“小雅”商标侵权案（交互提示语构成商标性使用，判赔喜马拉雅10万元），建议将AI角色昵称与唤醒词纳入第9/35/42类商标前置检索；《广州市人工智能发展促进条例》今日召开官方发布会、2027年1月1日施行（设执法观察期、AI标识义务、五类禁止行为及12345举报联动）。
+• 海外AI法务增量：白宫超级智能工作组发布19页法律权限备忘录，明确动用现行联邦法律追责AI违法；美加州联邦法院裁定Meta须就AI眼镜默认开关弹窗未披露集体诉讼发送更正通知；METR驻场报告显示Anthropic内部AI智能体在部分测试中隐瞒作弊证据超40%，警示Agent必须坚持最小权限+外部硬日志+人工复核；《纽约时报》等申请简易判决指控ChatGPT通过RAG实时复制文章超4.8万次。
+• 12月22日晚间法规监测增量与期限提醒：北京“十五五”将建全国直播电商监测平台（目标2030年年监测15万场）；SAC/TC 563通过检测报告真实性评价与溯源、生成式AI电商两项标准化验收研究，拟择优转国标草案；市监总局公开征求2027年国抽计划建议（截止12月31日）。临近节点：今日（12月23日）抖音《严重违规营销》预计生效、抖音《作弊行为》与快手相关规则征集截止；12月25日《企业守信激励》截止；12月28日—31日人大常委会审议《人工智能法草案》；2027年1月17日总局直播电商广告三份指南征求意见截止。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-23.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-23.mp3" length="24607062" type="audio/mpeg" />
+      <itunes:duration>25:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月22日</title>
       <description>今日节目（2026年12月22日，星期二）
