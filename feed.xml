@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:43:15 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:42:06 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,36 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月24日</title>
+      <description>今日节目（2026年12月24日，星期四）
+
+时间轴
+00:00 开场
+00:41 每日法商早报（12月24日，第二十六期）
+09:04 每日AI法务资讯（12月24日）
+17:23 12月23日晚间法规监测更新
+20:14 收尾
+
+说明：三路早报今日均已出稿，本期全部收录并去重联播（预包装食品数字标签国标 GB/T 48291—2026 合并于法商早报部分详述）。每日法商早报检索截止12月24日06:20；每日AI法务资讯更新于12月24日07:07；直播广告自媒体法规监测为12月23日晚间更新（18:08）。
+
+本期要点
+• 我国首个预包装食品数字标签国标 GB/T 48291—2026 对外发布（2027年4月1日实施）：支持页面放大和语音播报，要求信息真实准确、不得篡改、存储安全；建议2027年Q1前纳入食品选品包装审查清单，核查扫码页面防篡改与防营销弹窗遮挡。
+• 国务院食安办部署2027年元旦春节食品安全：紧盯大宗/节令/网红/特殊/婴辅食品及食品接触用纸/塑料一次性餐饮具，严查虚假宣传与“两超一非”；建议本周完成双节主推食品快筛与直播脚本合规复核。
+• 公安部网安局通报涉赛力斯网暴谣言案累计查处22人：沙坪坝警方8天快办AI虚假文章案，巴南警方查处廖某用AI重组热点伪装“个人体验”发49条不实信息牟利；提示对外可借警企快速通道固证维权，对内严禁AI改写未经核实的个人体验测评稿。
+• 市监总局修订两项电商信用国标（GB/T 36314—2026、GB/T 29622—2026）：新增平台与主管部门信息共享及上报涉嫌违法卖方义务；自营商城与私域小程序亦须关注信用数据分类分级保护。
+• 白宫AI工作组18页备忘录与跨境算力博弈：美联邦援引现行法追责AI危害不设新法，CRS警示自主AI智能体存在刑事追责真空；路透称字节/阿里/腾讯承诺采购逾200万颗英特尔Crescent Island芯片（尚无正式约束性订单）；商务部强硬回应美《2026年出口管制现代化法案》称必要时坚决反制；财政部发文推进电子会计档案单套管理与电子签名/区块链存证。
+• 国内AI法务增量：上海松江法院宣判AI换脸拟声批量带货侵权案（判赔3.65万元，明确“AI不可控”不减轻商家故意过错）；市监总局发布首批6项智能化医疗器械国标（2027年12月1日实施）；江苏网信办新增15款备案/33款登记（累计319款），CNNIC报告称全国备案1245款、登记955款、用户7.11亿；字节/阿里大模型ARR分别破500亿/300亿元，建议锁定2027年大模型采购四大核心条款。
+• 海外AI法务增量：美司法部撤诉，xAI领衔挑战《科罗拉多州AI法》案终结；Sam Altman呼吁设全新联邦AI安全机构并设“共同能力上限”；苹果请求驳回OpenAI商业秘密反诉（直指未明确具体泄露密点）；路透前瞻2027年美国AI版权裁决年；TechCrunch披露Anthropic内部运转数万个AI智能体形成10倍“影子组织”，警示Agent须守住最小权限、全链路留痕与高风险动作强制人工复核三道防线。
+• 晚间法规监测增量与节点：中互金协通报10款APP金融网络营销诱导性用语违规（15个工作日整改）；抖音《严重违规营销处置细则》（赠品权益宣传）预计12月23日已生效，《创作者作弊行为实施细则》（虚假热销贴片）征集12月23日截止；下周一（12月28—31日）全国人大常委会审议《人工智能法草案》和《价格法修正草案》。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-24.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-24.mp3" length="19898767" type="audio/mpeg" />
+      <itunes:duration>20:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月23日</title>
       <description>今日节目（2026年12月23日，星期三）
