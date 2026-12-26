@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:37:52 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:42:12 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,32 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月26日</title>
+      <description>今日节目（2026年12月26日，星期六）
+
+时间轴
+00:00 开场
+00:44 12月25日晚间法规监测更新
+08:45 收尾
+
+说明：今日（星期六）每日法商早报、每日AI法务资讯截至制作时尚未出新稿，本期专场收录12月25日晚间法规监测更新（检索窗口为12月24日18:15至12月25日18:15，北京时间）。
+
+本期要点
+• 测评合规深读（最高优先级）：方达律所12月24日拆解市场监管总局《直播电商领域广告监督管理系列指南（征求意见稿）》（2027年1月17日截止），指出《征求意见稿（一）》第七条（一）将“邀请/委托达人参与直播”直接认定为广告、第八条（三）将“达人参与展示商品包装/标签/配料表/价格”排除出非广告豁免清单，较现行《直播电商监督管理办法》第三十五条明显收紧；同时明确投流加热入广告、防堵“达人转员工”及AI数字分身归责。建议在1月17日前提交修改意见，明确无委托无对价的客观科普与独立测评不构成商业广告；内部严格隔离独立测评与商业带货流程并留存无商业对价台账。
+• 七部门《法治护航民营经济若干重点举措通知》（发改民营〔2026〕1730号）深挖与立法预警：在昨日早报基础上，昨晚法规监测拆出两条关键条款——第12条健全涉企网络侵权举报快速处置机制、加强“新型网络诋毁”办案指导（评测须守牢“事实证据—检测底稿—中立措辞”三级防线，自身遇抹黑亦可善用快处机制）；第5条明确制定实施《市场监督管理行政处罚裁量规定》并推进跨区域执法衔接（新增立法预警信号，现处计划/起草阶段，建议日常留存事前审核与主动整改时间戳以衔接后续从轻/免罚裁量）。
+• 地方监管工具补报：甘肃省市场监管局上线“广告合规一键智能检测小程序”（12月24日总局官网转载，非规范性文件，不创设新义务），依托AI/图像识别/语义分析免费提供文案与图片风险标示、法条列明与修改建议，可作为企业内部AI广告合规工具的监管端对标参考。
+• 临近节点与去重提示：昨日（12月25日）为《企业守信激励工作通知》征求意见截止日及江西直播合规指引介绍稿所称施行日（省局官网正式全文与文号仍未检索到）；下周一（12月28—31日）全国人大常委会审议《人工智能法草案》《价格法修正草案》《金融法草案（三审稿）》；12月31日市监总局2027年产品质量国抽计划建议征集截止；2027年1月4日江苏《反不正当竞争条例（草案）》征求意见截止；1月17日总局直播电商广告指南征求意见截止；1月24日国标《电子商务平台广告发布管理规范》征求意见截止。上海GEO合规指引（12月9日已报）不重复计列；网传“深圳珍爱网被罚109.5万元”暂未检索到官方处罚决定书原文直链，仅作未核验媒体线索备注。
+
+以上判断是编辑整理与实务提示，不构成法律意见。完整条目和原文链接见对应法规监测简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-26.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-26.mp3" length="8835388" type="audio/mpeg" />
+      <itunes:duration>09:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月25日</title>
       <description>今日节目（2026年12月25日，星期五）
