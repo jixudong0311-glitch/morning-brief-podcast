@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 08:42:12 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:41:39 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,33 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月27日</title>
+      <description>今日节目（2026年12月27日，星期日）
+
+时间轴
+00:00 开场
+00:54 江苏网信办2026年度网络执法典型案例（大模型API与SDK合规）
+04:01 案例观察：品牌合作虚假宣传判赔300万与大V私域荐股警示函
+07:01 立法预警、下周关键节点与行动清单
+09:31 收尾
+
+说明：今日（星期日）每日法商早报、每日AI法务资讯截至制作时尚未出新稿，本期专场收录12月26日晚间法规监测更新（检索窗口为12月25日18:15至12月26日18:04，北京时间）。
+
+本期要点
+• 江苏网信办2026年度12起网络执法典型案例（本窗口首次核验，头号实务警示）：12月25日江苏网信网发布，第1案（南通某科技公司App）明确即便仅调用第三方已备案大模型API提供问答或图文视频生成服务，若具舆论属性或社会动员能力仍须开展安全评估，且深度合成内容必须作显著标识，打破“接入合规API即免责”误区；同批案例7（南京）、案例8（镇江）、案例10（淮安）分别警示SDK后台静默采集应用安装卸载列表、未获单独同意对外提供个人信息、评论与仿冒党政机关/社会组织账号审核失责。建议下周内协同产研建立《AI功能与第三方SDK合规台账》完成自查。
+• 案例观察（媒体披露，暂未检索到官网文书直链）：① 上海松江法院审结三家公司未获授权举办“抖音扫码支付财富峰会”、虚构“战略合作/官方授权服务商”招揽加盟案，认定同时构成商标侵权与虚假宣传不正当竞争，连带判赔300万元（二审撤诉生效），提示对外合作严控商标及评测结论书面边界，遇第三方冒名可同步主张双重案由并追究连带赔偿；② 广东证监局〔2026〕228号、230号警示函查处无资质借微信公众号“贩财局”+知识星球/微信群及抖音“财经刘掌柜”+微信收费荐股，印证监管对“公域引流+私域付费转化”穿透执法成熟，强监管垂类须严防擦边引流。
+• 立法预警与下周关键节点：消费品测评合规深读今日无重要新增（方达律所总局直播电商广告指南解读暂仅出上篇）；明日（12月28日星期一至31日）十四届全国人大常委会第二十六次会议审议《人工智能法草案》（初审）、《价格法修正草案》及《金融法草案（三审稿）》，建议重点跟踪官方审议通稿；12月31日市监总局2027年产品质量国抽计划建议征集截止；2027年1月4日江苏《反不正当竞争条例（草案）》征求意见截止；1月17日总局《直播电商领域广告监督管理系列指南（征求意见稿）》征求意见截止（最高优先级）；1月24日国标《电子商务平台广告发布管理规范》征求意见截止。12月25日《企业守信激励工作通知》征求意见已截止销号；江西《网络直播营销合规指引》省局官网仍未公开正式全文与文号。
+
+以上判断是编辑整理与实务提示，不构成法律意见。完整条目和原文链接见对应法规监测简报页。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-27.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-27.mp3" length="9483224" type="audio/mpeg" />
+      <itunes:duration>09:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月26日</title>
       <description>今日节目（2026年12月26日，星期六）
