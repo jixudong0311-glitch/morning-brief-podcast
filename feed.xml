@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 08:41:05 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:42:57 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,34 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月30日</title>
+      <description>今日节目（2026年12月30日，星期三）
+
+时间轴
+00:00 开场
+02:13 每日法商早报（12月30日，第三十期）
+12:48 每日AI法务资讯（12月30日）
+22:15 12月29日晚间法规监测与跨年节点
+27:24 收尾
+
+说明：三路早报今日均已按时出稿，本期全部收录并去重联播（Google/Alphabet Gemini 4 测试环境代码失窃合并于AI法务资讯结合SEC Form 8-K公告详述；昨日已详述的全国市场监管工作会议不再重复）。每日法商早报检索截止12月30日06:21；每日AI法务资讯覆盖至12月30日07:00；直播、广告与自媒体法规监测为12月29日晚间更新（截止18:15）。
+
+本期要点
+• 评测与质检合规迎制度级变化：市场监管总局12月29日就《检验检测报告统一赋码与验证管理暂行规定（征求意见稿）》公开征求意见（截止2027年1月30日），拟对CMA报告实行“一报告一码”集中存储与扫码核验；叠加媒体报道黄天鹅诉王海测评名誉权案索赔1747.8万元（目前起诉阶段尚未裁判），提示提前区分CMA与CNAS项目、完善委检保密协议并严守测评核实留痕。
+• 跨年实务口径与财务内控硬动作：最高法发布新商标法时间效力司法解释（法释〔2026〕22号，2027年1月1日施行）；2027年消费品以旧换新补贴（发改环资〔2026〕1897号）收窄至乘用车、适老改造与家庭清洁机器人（最高补500元）、北方壁挂炉三类，未列冰箱/电视/手机，明天12月31日前须清查在播“国补”文案；公安部刑侦局紧急警示银企直联遭AI批量扫描OA/ERP漏洞盗划资金，元旦放假前须立即拔U盾、关夜间与节假日直联付款。
+• 消保共治、贴息政策与备案审查：九省市消协联合起诉“友米淘”4.1亿元刷单案调解生效，首次将平台、买单商家与专职刷手一并列为被告；财政部等六部门将四类贷款贴息延续至2027年底并取消事前审核；全国人大常委会法工委2026年收3834件审查建议，点名地方限制食盐跨区流通。
+• 国内AI立法与刑事红线：中央网信办披露1405款生成式AI完成备案，明确专门研究数字虚拟人、智能体与智能终端法规；国内首起AI伴侣涉黄案（Alien Chat）上海终审追加认定“传播行为”，否定“技术中立”免责，提示将系统提示词审计与安全护栏测试纳入必审清单；我国首个企业智能化成熟度国标GB/T 48963—2026（AIMM）与上海“模塑申城2.0”同日发布；Sand.ai开源4800亿参数音画视频模型MAGI-2。
+• 海外AI隐性广告、隐私与安全警报：韩国KFTC报告直指AI智能体将广告伪装成中立推荐与算法合谋；Anthropic紧急下线Claude桌面端静默扫描模块“Umber Finch”（153项本地查询），建议立即排查办公电脑AI桌面端并建白名单；Alphabet向SEC提交Form 8-K证实Gemini 4两版本代码自云端测试环境被窃；美国众议院定于2027年2月9日传召五家AI巨头掌门听证；OpenAI发布网络安全模型GPT-6.2 Cyber。
+• 12月29日晚间法规监测与跨年节点：补报最高法第50批指导性案例（281号五常大米案划清地理标志“产地+专用国标品质”双要件，直接用于农产品选品与测评审核；280号青花椒案与283号小米案同步提示）；工信部总第62批通报41款违规APP/SDK并下架8款；全国人大网进一步细化《价格法修正草案》与《金融法草案》条款。重点紧盯明天12月31日全国人大常委会闭幕、后天1月1日多项新规施行及1月4日江苏反不正当竞争条例草案征求意见截止。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-30.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-30.mp3" length="27090157" type="audio/mpeg" />
+      <itunes:duration>28:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月29日</title>
       <description>今日节目（2026年12月29日，星期二）
