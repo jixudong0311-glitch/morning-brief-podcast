@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 30 Dec 2026 08:42:57 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:44:47 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,33 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2026年12月31日</title>
+      <description>今日节目（2026年12月31日，星期四）
+
+时间轴
+00:00 开场
+02:09 每日法商早报（12月31日，第三十一期）
+13:58 每日AI法务资讯（12月31日）
+22:38 12月30日晚间法规监测与跨年节点
+28:09 收尾
+
+说明：三路早报今日均已按时出稿，本期全部收录并合并去重（外卖补贴十条及京沪处罚、平台首个强制性国标、七部门大中小企业融通三年行动计划已于每日法商早报合并详述；昨日已播报的九省市消协刷单案不再重复）。每日法商早报检索截止12月31日06:12；每日AI法务资讯覆盖至12月31日07:00；直播、广告与自媒体法规监测为12月30日晚间更新（截止18:15）。
+
+本期要点
+• 平台“反内卷”强执法与首个强制性国标落地：市场监管总局发布《外卖平台补贴行为规范十条》，京沪对美团外卖、淘宝闪购各罚200万元并联合约谈京东外卖，三家承诺12项措施（含付费推广显著标明“广告”并与自然搜索区分）；平台经济首个强制性国标《网络交易平台履行主体资质审核公示义务基本要求》获批发布，严防“幽灵店铺”与营销页藏证。
+• 岁末用工、产业资本与出海关税新变量：全总、最高法、最高检发布“一函两书”10个典型案例，口头裁员23人及降薪20%于3日内联动纠偏；工信部等七部门印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》（工信部联企业〔2026〕305号），鼓励开放算力、检验检测与合规支持；国资委定调央企回购注销常态化稳市；泰国2027年1月1日起取消部分跨境电商关税减免（税率最高30%）；补充工信部总第62批APP/SDK通报重点名单；摩尔线程发布全国产化“庐山”工程与旗舰芯片MTT S6000及192GB推理卡T1000。
+• 国内AI直播执法、备案与隐私合规：上海金山区市监局查处直播间AI主播虚假宣传普通酸奶保健功能案，明确委托第三方制作不可免责（同步披露广州番禺虚拟人“方桃子”违规美瞳广告被罚6.8万余元）；国家网信办发布第二十批深度合成算法备案；抖音生活服务“直播消费者人脸隐私保护方案”入选2026年个保典型案例；字节跳动Seed团队推出可编程世界模型SeedWorld 1.0预览版。
+• 海外AI新法生效与加密安全预警：2027年1月1日美国约17州AI新法同步生效（纽约/伊利诺伊72小时安全事件上报、多州聊天机器人与广告披露规范）；联邦法院驳回Meta前员工阻拦“AI辅助裁员”初步禁令（Doe 1 v. Meta）及三大平台阻拦加州青少年社媒法AB 1709禁令；美官方因AI实验室发现紧急预警DSA、P-256等四类加密体系并敦促向后量子加密迁移；Oracle获Broadcom最高157亿美元供应商融资采购并回租OpenAI定制芯片Jalapeño。
+• 12月30日晚间法规监测与跨年关键节点：湖南高院发布典型案例，明确十万粉自媒体博主兼具经营者身份，但基于真实消费体验并尽到相当注意义务的差评不构成商业诋毁；深读市场监管总局CMA报告统一赋码征求意见稿（1月30日截止）并梳理3条可落地修改建议（分级验真脱敏、商业秘密标注、非CMA边界与过渡期）；紧盯今日全国人大常委会闭幕、节前定夺1月4日截止的江苏反法草案第17条反馈及明日多项新规施行。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-31.mp3</link>
+      <guid isPermaLink="false">morning-brief-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2026-12-31.mp3" length="28334840" type="audio/mpeg" />
+      <itunes:duration>29:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月30日</title>
       <description>今日节目（2026年12月30日，星期三）
