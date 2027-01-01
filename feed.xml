@@ -5,7 +5,7 @@
     <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     <description>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 08:44:47 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:36:51 +0800</lastBuildDate>
     <atom:link href="https://jixudong0311-glitch.github.io/morning-brief-podcast/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Bill</itunes:author>
     <itunes:summary>每日汇总法商早报、AI法务资讯与法规监测更新的专属晨间语音联播。</itunes:summary>
@@ -18,6 +18,33 @@
       <title>靖玮晨间早报</title>
       <link>https://jixudong0311-glitch.github.io/morning-brief-podcast</link>
     </image>
+    <item>
+      <title>晨间早报 2027年1月1日</title>
+      <description>今日节目（2027年1月1日，星期五）
+
+时间轴
+00:00 开场
+02:55 每日法商早报（1月1日，第三十二期）
+12:47 每日AI法务资讯（1月1日）
+22:26 12月31日晚间法规监测（直播、广告与自媒体）
+30:08 收尾
+
+说明：三路早报今日均已按时出稿，本期全部收录并合并去重（蚂蚁开源 LLaDA3.0-Air 合并至每日AI法务资讯与阿里云 Qwen-Image-3.5 一并展开；今日施行的上海营商网络环境规定与儿童手表国标已于AI法务资讯段详述，法规监测段不再重复）。每日法商早报检索截止1月1日06:18；每日AI法务资讯更新于1月1日07:08；直播、广告与自媒体法规监测为12月31日晚间更新（截止18:15）。
+
+本期要点
+• 消费品强制国标与自营电商收银台监管：市场监管总局发布新版《化妆品通用标签》强制性国标（GB 5296.3—2026，2029年1月实施），首次将免费试用、赠予、兑换小样全部纳入强制标注并新增电子标签、强化儿童化妆品警示；中国互金协会点名网易严选、当当、转转等11款垂直电商App及微信小程序收银台违规展示信贷，要求15个工作日内整改。
+• 金融顶层立法、资本市场追责与跨境经贸算力变量：全国人大常委会表决通过“金融三法”（主席令第92—94号，《金融法》及两修订案，2027年4月1日施行）；证监会即日施行《证券市场先行赔付指导意见》（21条）并通报金通灵、美尚生态、锦州港三起特别代表人诉讼一审判赔超23亿元；商务部2026年第74号公告延续对加部分商品不加征反歧视关税至2028年底；12月制造业PMI 49.5%但中小企业与零售餐饮承压；美国《2026年出口管制现代化法案》（ECMA）今日自动生效，单次违规罚金升至120万美元、追诉期延至10年。
+• 国内AI立法、地方新规与多模态模型动态：《人工智能法（草案）》（6章81条）全文公开征求意见至1月29日；《广州市人工智能发展促进条例》、上海《优化营商网络环境若干规定》（沪府令第27号）及《儿童手表安全技术要求》国标（设AI问答内容安全池、禁开屏广告）今日施行；蚂蚁inclusionAI以MIT协议开源124B视觉语言模型LLaDA3.0-Air-Preview，阿里云推出支持超100轮无痕局部修改的Qwen-Image-3.5。
+• 海外AI合规与治理警示：美国SEC在Anthropic IPO前连续6轮问询其AI算力协议与负债披露；《卫报》披露Google 10亿美元FTC校园Gemini和解案内部细节，知情同意曾被视为“减速带”；SpaceX被曝违规使用Claude输出训练Grok引发断供与供应商审计权风波；Anthropic CEO宣布2027年安全优先于研发速度并支持算力与安全挂钩立法；微软AI CEO预警应禁止AI自主赚钱与独立运营业务。
+• 12月31日晚间法规监测重磅：市场监管总局修订公布《检验检测机构监督管理办法》（总局令第133号，2027年2月1日施行），取消检测专用章改盖公章、要求送检书面承诺、严打“明知/应知仍使用”及利用报告虚假宣传与商业诋毁；百万粉汽车博主损害小米汽车商誉案二审维持有期徒刑1年8个月、罚金10万元，划清虚假测评刑事红线；京津冀三地联合发布双节广告合规提示；补齐平台资质国标正式编号GB 48952-2026（2027年7月1日实施）。</description>
+      <link>https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2027-01-01.mp3</link>
+      <guid isPermaLink="false">morning-brief-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:00 +0800</pubDate>
+      <enclosure url="https://jixudong0311-glitch.github.io/morning-brief-podcast/episodes/2027-01-01.mp3" length="30489849" type="audio/mpeg" />
+      <itunes:duration>31:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:author>Bill</itunes:author>
+    </item>
     <item>
       <title>晨间早报 2026年12月31日</title>
       <description>今日节目（2026年12月31日，星期四）
